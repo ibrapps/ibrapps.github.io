@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -5,6 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Digital Support</title>
 <style>
+* {
+  box-sizing: border-box;
+}
 body {
   font-family: Arial, sans-serif;
   background: #10141c;
@@ -12,23 +16,88 @@ body {
   text-align: center;
   padding: 40px 20px;
   line-height: 1.8;
+  margin: 0;
 }
 main {
   max-width: 650px;
   margin: auto;
 }
-a { color: #60a5fa; }
+a {
+  color: #60a5fa;
+  overflow-wrap: anywhere;
+}
+.card {
+  background: #19212d;
+  border: 1px solid #2d394a;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 24px 0;
+}
+.muted {
+  color: #aebccc;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #2d394a;
+  margin: 28px 0;
+}
+footer {
+  color: #aebccc;
+  font-size: 13px;
+  margin-top: 32px;
+}
 </style>
 </head>
 <body>
 <main>
+
 <h1>Digital Support</h1>
 <p>Uygulama ve Oyun Destek Merkezi</p>
-<p>Application &amp; Game Support Center</p>
+<p lang="en">Application &amp; Game Support Center</p>
+
 <hr>
-<h2>İletişim / Contact</h2>
-<p><a href="mailto:ibrapps.support@gmail.com">
-ibrapps.support@gmail.com</a></p>
+
+<h2>Uygulamalarımız / Our Apps</h2>
+
+<section class="card">
+  <h2>Araba Parkuru</h2>
+  <p>Mobil araba ve engel aşma oyunu.</p>
+  <p lang="en">Mobile car and obstacle course game.</p>
+  <p class="muted">Android &amp; iOS</p>
+  <p>
+    <a href="araba-parkuru-privacy.html">
+      Gizlilik Politikası / Privacy Policy
+    </a>
+  </p>
+  <p>
+    <a href="mailto:ibrapps.support@gmail.com?subject=Araba%20Parkuru%20Support">
+      Oyun Desteği / Game Support
+    </a>
+  </p>
+</section>
+
+<section class="card">
+  <h2>İletişim / Contact</h2>
+  <p>
+    Teknik sorunlar, hata bildirimleri, öneriler ve
+    gizlilik talepleriniz için bizimle iletişime geçebilirsiniz.
+  </p>
+  <p lang="en">
+    Contact us for technical issues, bug reports,
+    suggestions and privacy-related requests.
+  </p>
+  <p>
+    <a href="mailto:ibrapps.support@gmail.com">
+      ibrapps.support@gmail.com
+    </a>
+  </p>
+</section>
+
+<footer>
+  <p>Digital Support &copy; 2026</p>
+  <p>Tüm hakları saklıdır. / All rights reserved.</p>
+</footer>
+
 </main>
 </body>
 </html>
